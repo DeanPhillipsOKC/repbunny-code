@@ -39,7 +39,7 @@
   },
   "devDependencies": {
     "@capacitor/android": "^8.6.2",
-    "@capacitor/cli": "^8.6.2",
+    "@capacitor/cli": "^8.7.1",
     "@capacitor/ios": "^8.6.2",
     "@playwright/test": "1.65.1",
     "@types/sql.js": "^1.16.1",
